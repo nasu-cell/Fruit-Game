@@ -1,0 +1,490 @@
+fileFormatVersion: 2
+guid: df2af69ad8b01cd4aa5c4256f5493b1e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8198282370072753907
+    second: Fruits-image_0
+  - first:
+      213: -3556092105943344989
+    second: Fruits-image_1
+  - first:
+      213: -5113628629095754012
+    second: Fruits-image_2
+  - first:
+      213: 1940452479318024123
+    second: Fruits-image_3
+  - first:
+      213: -1830283892588754355
+    second: Fruits-image_4
+  - first:
+      213: 3339951609561883542
+    second: Fruits-image_5
+  - first:
+      213: -8100800956551671081
+    second: Fruits-image_6
+  - first:
+      213: -4622713602978087572
+    second: Fruits-image_7
+  - first:
+      213: -5395078374358863153
+    second: Fruits-image_8
+  - first:
+      213: -904096529874829408
+    second: Fruits-image_9
+  - first:
+      213: -8412500265005910492
+    second: Fruits-image_10
+  - first:
+      213: 5027940020060054098
+    second: Fruits-image_11
+  - first:
+      213: 8934200019096357331
+    second: Fruits-image_12
+  - first:
+      213: 4388405513936978144
+    second: Fruits-image_13
+  - first:
+      213: -7200633675422912957
+    second: Fruits-image_14
+  - first:
+      213: -3203361829070466880
+    second: Fruits-image_15
+  - first:
+      213: -599985513344580259
+    second: Fruits-image_16
+  - first:
+      213: -4769395688983266907
+    second: Fruits-image_17
+  - first:
+      213: -7697319633414078110
+    second: Fruits-image_18
+  - first:
+      213: -2544532360959025312
+    second: Fruits-image_19
+  - first:
+      213: 5376246877575578187
+    second: Fruits-image_20
+  - first:
+      213: -7326828437634761707
+    second: Fruits-image_21
+  - first:
+      213: -3396396714419030934
+    second: Fruits-image_22
+  - first:
+      213: -3555922848594228713
+    second: Fruits-image_23
+  - first:
+      213: -5284931113741910992
+    second: Fruits-image_24
+  - first:
+      213: -3991001775503892649
+    second: Fruits-image_25
+  - first:
+      213: 5734455088671975451
+    second: Fruits-image_26
+  - first:
+      213: 3057595989856140299
+    second: Fruits-image_27
+  - first:
+      213: -908988175397751495
+    second: Fruits-image_28
+  - first:
+      213: -2433971940853663483
+    second: Fruits-image_29
+  - first:
+      213: 2824714822822427673
+    second: Fruits-image_30
+  - first:
+      213: 5878288621523235144
+    second: Fruits-image_31
+  - first:
+      213: -4440455977583874075
+    second: Fruits-image_32
+  - first:
+      213: 2422132111913953086
+    second: Fruits-image_33
+  - first:
+      213: -6489177270650701590
+    second: Fruits-image_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Peach
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 132
+        width: 294
+        height: 311
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6b884116626c170800000000000000
+      internalID: 8198282370072753907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pineapple
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 117
+        width: 256
+        height: 390
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a81da4121936aec0800000000000000
+      internalID: -3556092105943344989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Melon
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 127
+        width: 288
+        height: 346
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e6da71eaddb809b0800000000000000
+      internalID: -5113628629095754012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Watermelon
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 121
+        width: 328
+        height: 354
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbfd64dbf3fddea10800000000000000
+      internalID: 1940452479318024123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Apple
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 540
+        width: 296
+        height: 329
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ea3b2a2d5321c90800000000000000
+      internalID: -7200633675422912957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grape
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 544
+        width: 286
+        height: 328
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0cb80a5a53ce6a20800000000000000
+      internalID: 3057595989856140299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cherry
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 545
+        width: 200
+        height: 275
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50936206a6bc83ed0800000000000000
+      internalID: -2433971940853663483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Strawberry
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 531
+        width: 273
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841fc155b50e39150800000000000000
+      internalID: 5878288621523235144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 529
+        width: 289
+        height: 294
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef6a5f90d45062c0800000000000000
+      internalID: -4440455977583874075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pear
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 121
+        width: 299
+        height: 331
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37a2b1a2542d9120800000000000000
+      internalID: 2422132111913953086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c170616a7e941054ba359e3c95fb1639
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Apple: -7200633675422912957
+      Cherry: -2433971940853663483
+      Fruits-image_10: -8412500265005910492
+      Fruits-image_11: 5027940020060054098
+      Fruits-image_12: 8934200019096357331
+      Fruits-image_13: 4388405513936978144
+      Fruits-image_15: -3203361829070466880
+      Fruits-image_16: -599985513344580259
+      Fruits-image_17: -4769395688983266907
+      Fruits-image_18: -7697319633414078110
+      Fruits-image_19: -2544532360959025312
+      Fruits-image_20: 5376246877575578187
+      Fruits-image_21: -7326828437634761707
+      Fruits-image_22: -3396396714419030934
+      Fruits-image_23: -3555922848594228713
+      Fruits-image_24: -5284931113741910992
+      Fruits-image_25: -3991001775503892649
+      Fruits-image_26: 5734455088671975451
+      Fruits-image_28: -908988175397751495
+      Fruits-image_30: 2824714822822427673
+      Fruits-image_34: -6489177270650701590
+      Fruits-image_4: -1830283892588754355
+      Fruits-image_5: 3339951609561883542
+      Fruits-image_6: -8100800956551671081
+      Fruits-image_7: -4622713602978087572
+      Fruits-image_8: -5395078374358863153
+      Fruits-image_9: -904096529874829408
+      Grape: 3057595989856140299
+      Melon: -5113628629095754012
+      Orange: -4440455977583874075
+      Peach: 8198282370072753907
+      Pear: 2422132111913953086
+      Pineapple: -3556092105943344989
+      Strawberry: 5878288621523235144
+      Watermelon: 1940452479318024123
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
