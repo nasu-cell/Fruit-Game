@@ -1,17 +1,24 @@
 using UnityEngine;
-using Cysharp.Threading.Tasks;
+using System.Collections.Generic;
 
 public class FruitBehavior : MonoBehaviour
-{
+{ 
+
     [SerializeField]
     private int sizeNumber;
     public int SizeNumber => sizeNumber;
+
+    [SerializeField]
+    private List<int> scorePoints = new List<int>();
+    public GameManager GameManager;
+
     public FruitSpawner Spawner;
+
+    public CloudController Cloud;
     private bool isMerging = false;
     private Rigidbody2D rb;
     private bool isDropping = false;
-    public CloudController Cloud;
-
+   
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
     {
@@ -61,7 +68,10 @@ public class FruitBehavior : MonoBehaviour
         if(newSizeNumber <= Spawner.MaxSizeNumber)
         {
             Spawner.SpawnFruit(spawnPoint, newSizeNumber, true);
+            GameManager.ScoreUpdate(scorePoints[newSizeNumber]);
+            return;
         }
+        GameManager.ScoreUpdate(scorePoints[newSizeNumber]);
     }
    
 

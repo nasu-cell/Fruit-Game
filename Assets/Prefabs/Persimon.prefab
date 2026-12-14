@@ -82,7 +82,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 2
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1281140465345502836, guid: 169cdea75159ef94083e872518e98ba5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -171,5 +171,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FruitBehavior
   sizeNumber: 3
+  scorePoints: 000000000100000003000000060000000a0000000f000000150000001c000000240000002d0000003700000042000000
+  GameManager: {fileID: 0}
   Spawner: {fileID: 0}
   Cloud: {fileID: 0}

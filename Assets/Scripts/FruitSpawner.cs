@@ -6,6 +6,10 @@ public class FruitSpawner : MonoBehaviour
 {
     [SerializeField]
     private List<GameObject> Fruits = new List<GameObject>();
+
+    [SerializeField]
+    GameManager gameManager; 
+
     [SerializeField]
     private CloudController cloud;
     public int MaxSizeNumber =>  Fruits.Count - 1;
@@ -25,6 +29,7 @@ public class FruitSpawner : MonoBehaviour
     {
         FruitBehavior newFruit = Instantiate(Fruits[sizeNumber], spawnPoint, Fruits[sizeNumber].transform.rotation).GetComponent<FruitBehavior>();
         newFruit.Spawner = this;
+        newFruit.GameManager = gameManager;
         if (isMerging)
         {
             newFruit.Drop();
