@@ -218,10 +218,10 @@ TextureImporter:
       name: Peach
       rect:
         serializedVersion: 2
-        x: 330
+        x: 321
         y: 132
-        width: 294
-        height: 311
+        width: 303
+        height: 310
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -240,10 +240,10 @@ TextureImporter:
       name: Pineapple
       rect:
         serializedVersion: 2
-        x: 636
+        x: 632
         y: 117
-        width: 256
-        height: 390
+        width: 260
+        height: 375
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -262,9 +262,9 @@ TextureImporter:
       name: Melon
       rect:
         serializedVersion: 2
-        x: 907
+        x: 906
         y: 127
-        width: 288
+        width: 293
         height: 346
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -416,7 +416,7 @@ TextureImporter:
       name: Pear
       rect:
         serializedVersion: 2
-        x: 16
+        x: 18
         y: 121
         width: 299
         height: 331
