@@ -1,7 +1,9 @@
+using Cysharp.Threading.Tasks;
+using System;
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-using System.Collections.Generic;
 
 public class UIManager : MonoBehaviour
 {
@@ -9,6 +11,12 @@ public class UIManager : MonoBehaviour
     private TMP_Text scoreText;
     [SerializeField]
     private Image nextSprite;
+
+    [SerializeField]
+    private GameObject resultPanel;
+
+    [SerializeField]
+    private TMP_Text resultText;
 
     [SerializeField]
     private List<Sprite> fruitSprites = new List<Sprite>();
@@ -31,5 +39,15 @@ public class UIManager : MonoBehaviour
     public void NextFruitDisplay(int NexrSizeNumber)
     {
         nextSprite.sprite = fruitSprites[NexrSizeNumber];
+    }
+    public async UniTask GameStartDisplay()
+    {
+        await UniTask.Delay(TimeSpan.FromSeconds(2f));
+    }
+    public void GameOverDisplay(int score)
+    {
+        resultText.text = score.ToString();
+        resultPanel.SetActive(true);
+
     }
 }

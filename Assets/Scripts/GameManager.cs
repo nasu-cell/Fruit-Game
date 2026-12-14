@@ -2,9 +2,7 @@ using Cysharp.Threading.Tasks;
 using System;
 using UnityEngine;
 public class GameManager : MonoBehaviour
-{ 
-    [SerializeField]
-    private PlayerInput playerInput;
+{
     [SerializeField]
     private FruitSpawner fruitSpawner;
     [SerializeField]
@@ -17,14 +15,13 @@ public class GameManager : MonoBehaviour
     private int nextSizeNumber;
     public int NextSizeNumber => nextSizeNumber;
     private int score;
-    private bool isPlaying;
+    private bool isPlaying = false;
+    public bool IsPlaying => isPlaying;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        int n = UnityEngine.Random.Range(0, 5);
-        nextSizeNumber = UnityEngine.Random.Range(0, 5);
-        SpawnNext(n);
+        GameStart().Forget();
     }
     private void OnEnable()
     {
@@ -35,6 +32,15 @@ public class GameManager : MonoBehaviour
     void Update()
     {
         
+    }
+    private async UniTask GameStart()
+    {
+        int startSizeNumber = UnityEngine.Random.Range(0, 5);
+        nextSizeNumber = UnityEngine.Random.Range(0, 5);
+        await uiManager.GameStartDisplay();
+        isPlaying = true;
+        SpawnNext(startSizeNumber);
+
     }
     private void OnDrop()
     {
@@ -57,5 +63,10 @@ public class GameManager : MonoBehaviour
         score += point;
         uiManager.ScoreDisplay(score);
 
+    }
+    public void GameOver()
+    {
+        isPlaying = false;
+        uiManager.GameOverDisplay(score);
     }
 }

@@ -18,6 +18,7 @@ public class FruitBehavior : MonoBehaviour
     private bool isMerging = false;
     private Rigidbody2D rb;
     private bool isDropping = false;
+    public bool IsDropping => isDropping;
    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
