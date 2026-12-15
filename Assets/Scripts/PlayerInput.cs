@@ -6,7 +6,7 @@ public class PlayerInput : MonoBehaviour
     private GameInput input;
     public float Move { get; private set;}
     [SerializeField]
-    private CloudController cloudController;
+    private GameManager gameManager;
     public event Action OnDrop;
 
 
@@ -18,15 +18,27 @@ public class PlayerInput : MonoBehaviour
     {
         input.Enable();
     }
+    private void OnDisable()
+    {
+        input.Disable();
+    }
+
+    private void OnDestroy()
+    {
+        input.Dispose();   
+    }
 
 
     // Update is called once per frame
     void Update()
     {
-        Move = input.GamePlay.Move.ReadValue<float>();
-        if (input.GamePlay.Drop.WasPressedThisFrame())
+        if (gameManager.IsPlaying)
         {
-            OnDrop?.Invoke();
+            Move = input.GamePlay.Move.ReadValue<float>();
+            if (input.GamePlay.Drop.WasPressedThisFrame())
+            {
+                OnDrop?.Invoke();
+            }
         }
     }
 

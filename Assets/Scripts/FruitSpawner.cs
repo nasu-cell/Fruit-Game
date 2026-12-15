@@ -28,8 +28,7 @@ public class FruitSpawner : MonoBehaviour
     public void SpawnFruit(Vector3 spawnPoint,int sizeNumber, bool isMerging)
     {
         FruitBehavior newFruit = Instantiate(Fruits[sizeNumber], spawnPoint, Fruits[sizeNumber].transform.rotation).GetComponent<FruitBehavior>();
-        newFruit.Spawner = this;
-        newFruit.GameManager = gameManager;
+        newFruit.Initialize(this, gameManager);
         if (isMerging)
         {
             newFruit.Drop();
