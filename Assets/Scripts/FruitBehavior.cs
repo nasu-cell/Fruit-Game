@@ -1,5 +1,6 @@
-using UnityEngine;
 using System.Collections.Generic;
+using Unity.VisualScripting;
+using UnityEngine;
 
 public class FruitBehavior : MonoBehaviour
 { 
@@ -25,6 +26,16 @@ public class FruitBehavior : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         rb.simulated = false;
+    }
+    public void Initialize(FruitSpawner spawner, GameManager gameManager)
+    {
+        Spawner = spawner;
+        GameManager = gameManager;
+        GameManager.OnRestart += Restart; 
+    }
+    private void OnDestroy()
+    {
+        GameManager.OnRestart -= Restart;
     }
 
     // Update is called once per frame
@@ -70,9 +81,16 @@ public class FruitBehavior : MonoBehaviour
         {
             Spawner.SpawnFruit(spawnPoint, newSizeNumber, true);
             GameManager.ScoreUpdate(scorePoints[newSizeNumber]);
+            GameManager.PlaySE();
             return;
         }
         GameManager.ScoreUpdate(scorePoints[newSizeNumber]);
+        GameManager.PlaySE();
+    }
+
+    private void Restart()
+    {
+        Destroy(gameObject);
     }
    
 

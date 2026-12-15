@@ -1,6 +1,9 @@
 using Cysharp.Threading.Tasks;
 using System;
+using System.Threading;
+using Unity.VisualScripting.Antlr3.Runtime;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 public class GameManager : MonoBehaviour
 {
     [SerializeField]
@@ -9,6 +12,10 @@ public class GameManager : MonoBehaviour
     private CloudController cloudController;
     [SerializeField]
     private UIManager uiManager;
+
+    [SerializeField]
+    private AudioManager audioManager;
+
     [SerializeField]
     float delayTime;
     private Vector3 spawnPoint;
@@ -17,6 +24,9 @@ public class GameManager : MonoBehaviour
     private int score;
     private bool isPlaying = false;
     public bool IsPlaying => isPlaying;
+    public event Action OnRestart;
+    public event Action OnGameOver;
+    private CancellationTokenSource spawnCts;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -27,6 +37,10 @@ public class GameManager : MonoBehaviour
     {
         cloudController.OnFruitDropped += OnDrop;
     }
+    private void OnDisable()
+    {
+        cloudController.OnFruitDropped -= OnDrop;
+    }
 
     // Update is called once per frame
     void Update()
@@ -35,6 +49,8 @@ public class GameManager : MonoBehaviour
     }
     private async UniTask GameStart()
     {
+        ResetSpawnCts();
+        audioManager.PlayBGM();
         int startSizeNumber = UnityEngine.Random.Range(0, 5);
         nextSizeNumber = UnityEngine.Random.Range(0, 5);
         await uiManager.GameStartDisplay();
@@ -44,11 +60,15 @@ public class GameManager : MonoBehaviour
     }
     private void OnDrop()
     {
-        SpawnDelay().Forget();
+        SpawnDelay(spawnCts.Token).Forget();
     }
-    private async UniTask SpawnDelay()
+    private async UniTask SpawnDelay(CancellationToken token)
     {
-        await UniTask.Delay(TimeSpan.FromSeconds(delayTime));
+        bool canceled = await UniTask.Delay(TimeSpan.FromSeconds(delayTime), cancellationToken: token).SuppressCancellationThrow();
+        if (canceled || !isPlaying)
+        {
+            return;
+        }
         SpawnNext(nextSizeNumber);
     }
     private void SpawnNext(int sizeNumber)
@@ -64,9 +84,33 @@ public class GameManager : MonoBehaviour
         uiManager.ScoreDisplay(score);
 
     }
+    public void PlaySE()
+    {
+        audioManager.PlayMergeSE();
+    }
+    private void ResetSpawnCts()
+    {
+        spawnCts?.Cancel();
+        spawnCts?.Dispose();
+        spawnCts = CancellationTokenSource.CreateLinkedTokenSource(destroyCancellationToken);
+    }
+
+    public void Restart()
+    {
+        score = 0;
+        OnRestart?.Invoke();
+        GameStart().Forget();
+    }
     public void GameOver()
     {
+        audioManager.StopBGM();
         isPlaying = false;
+        spawnCts.Cancel();
+        OnGameOver?.Invoke();
         uiManager.GameOverDisplay(score);
+    }
+    public void ToTitle()
+    {
+        SceneManager.LoadScene("TitleScene");
     }
 }

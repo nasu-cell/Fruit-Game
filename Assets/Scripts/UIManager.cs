@@ -8,6 +8,9 @@ using UnityEngine.UI;
 public class UIManager : MonoBehaviour
 {
     [SerializeField]
+    private GameManager gameManager;
+
+    [SerializeField]
     private TMP_Text scoreText;
     [SerializeField]
     private Image nextSprite;
@@ -22,9 +25,14 @@ public class UIManager : MonoBehaviour
     private List<Sprite> fruitSprites = new List<Sprite>();
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    void Awake()
     {
-        
+        nextSprite.enabled = false;
+    }
+
+    private void OnEnable()
+    {
+        gameManager.OnRestart += Restart;
     }
 
     // Update is called once per frame
@@ -39,6 +47,7 @@ public class UIManager : MonoBehaviour
     public void NextFruitDisplay(int NexrSizeNumber)
     {
         nextSprite.sprite = fruitSprites[NexrSizeNumber];
+        nextSprite.enabled = true;
     }
     public async UniTask GameStartDisplay()
     {
@@ -49,5 +58,10 @@ public class UIManager : MonoBehaviour
         resultText.text = score.ToString();
         resultPanel.SetActive(true);
 
+    }
+    private void Restart()
+    {
+        ScoreDisplay(0);
+        resultPanel.SetActive(false);
     }
 }

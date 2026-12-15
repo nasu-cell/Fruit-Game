@@ -5,6 +5,10 @@ public class CloudController : MonoBehaviour
 {
     [SerializeField]
     private PlayerInput playerInput;
+
+    [SerializeField]
+    private GameManager gameManager;
+
     [SerializeField]
     private float speed;
     [SerializeField]
@@ -25,16 +29,24 @@ public class CloudController : MonoBehaviour
     private void OnEnable()
     {
         playerInput.OnDrop += DropFruit;
+        gameManager.OnGameOver += GameOver;
     }
-
+    private void OnDisable()
+    {
+        playerInput.OnDrop -= DropFruit;
+        gameManager.OnGameOver -= GameOver;
+    }
     // Update is called once per frame
     void Update()
     {
-        transform.position += new Vector3(playerInput.Move, 0, 0) * speed * Time.deltaTime;
+        if (gameManager.IsPlaying)
+        { 
+            transform.position += new Vector3(playerInput.Move, 0, 0) * speed * Time.deltaTime;
 
-        Vector3 pos = transform.position;
-        pos.x = Mathf.Clamp(pos.x, minX, maxX);
-        transform.position = pos;
+            Vector3 pos = transform.position;
+            pos.x = Mathf.Clamp(pos.x, minX, maxX);
+            transform.position = pos;
+        }
     }
     public void SetFruit(FruitBehavior fruit)
     {
@@ -49,5 +61,14 @@ public class CloudController : MonoBehaviour
         targetFruit.Drop();
         targetFruit = null;
         OnFruitDropped?.Invoke();
+    }
+    private void GameOver()
+    {
+        if (targetFruit == null)
+        {
+            return;
+        }
+        Destroy(targetFruit.gameObject); 
+        targetFruit = null;
     }
 }
