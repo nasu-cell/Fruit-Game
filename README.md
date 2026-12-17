@@ -57,7 +57,7 @@
 
 ### ブラウザでプレイ
 
-UnityRoomで公開しています：[こちらからプレイ](https://unityroom.com/games/fruit-game)
+unityroomで公開しています：[こちらからプレイ](https://unityroom.com/games/fruit-game)
 
 ### プレイ動画
 
