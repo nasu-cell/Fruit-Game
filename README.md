@@ -55,9 +55,9 @@
 
 ## プレイ方法
 
-### 公開リンク / ダウンロード
+### ブラウザでプレイ
 
-> *(公開リンク・ビルドのダウンロード先をここに追加)*
+UnityRoomで公開しています：[こちらからプレイ](https://unityroom.com/games/fruit-game)
 
 ### プレイ動画
 
@@ -223,7 +223,6 @@ Input System の `GameInput.inputactions` から C# クラスを生成し、`Pla
 - [ ] `UIManager` のイベント購読を `OnDisable` で解除する
 - [ ] 使っていないシーン（`SampleScene`）や入力アセット（`InputSystem_Actions`）を整理する
 - [ ] 合体時のエフェクトを追加する
-- [ ] WebGL ビルドを公開する
 
 ---
 
