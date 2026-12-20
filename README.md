@@ -61,7 +61,8 @@ unityroomで公開しています：[こちらからプレイ](https://unityroom
 
 ### プレイ動画
 
-> *(YouTube のプレイ動画リンクをここに追加)*
+> [![ローカル対戦のデモ動画](https://img.youtube.com/vi/iXoJvJIrZ8s/0.jpg)](https://www.youtube.com/watch?v=iXoJvJIrZ8s)
+
 
 ### 動作環境
 
@@ -262,10 +263,9 @@ Assets/
 
 | 素材名 | 提供元 | 用途 | ライセンス |
 |--------|--------|------|------------|
-| フルーツ・背景・雲・容器の画像 | AI 画像生成 | スプライト | *(記入)* |
+| フルーツ・背景・雲・容器の画像 | AI 画像生成 | スプライト |　なし　|
 | Casual & Relaxing Game Music | Unity Asset Store（無料アセット） | BGM | Standard Unity Asset Store EULA |
 | Casual Game Sounds U6 | Unity Asset Store（無料アセット） | SE | Standard Unity Asset Store EULA |
-| font_1_kokumr | *(記入)* | UI フォント | *(記入)* |
 | UniTask | Cysharp | 非同期処理 | MIT License |
 
 本プロジェクトに含まれるサードパーティアセットは、各提供元のライセンスに従います。
